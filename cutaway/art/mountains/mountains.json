@@ -1,0 +1,156 @@
+{
+ "matterhorn": {
+  "file": "matterhorn.png",
+  "width": 1211,
+  "height": 908,
+  "use": "The default. Black ink on cream.",
+  "theme": "midnight",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.5%"
+  }
+ },
+ "matterhorn-blue": {
+  "file": "matterhorn-blue.png",
+  "width": 1211,
+  "height": 908,
+  "use": "Printed pages, or anywhere that needs daylight.",
+  "theme": "paper",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.5%"
+  }
+ },
+ "matterhorn-plum": {
+  "file": "matterhorn-plum.png",
+  "width": 1211,
+  "height": 908,
+  "use": "Warm, softer posters.",
+  "theme": "espresso",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.5%"
+  }
+ },
+ "matterhorn-dissected": {
+  "file": "matterhorn-dissected.png",
+  "width": 1211,
+  "height": 908,
+  "use": "Technical projects: half print, half mesh.",
+  "theme": "midnight",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.5%"
+  }
+ },
+ "matterhorn-mesh": {
+  "file": "matterhorn-mesh.png",
+  "width": 1211,
+  "height": 908,
+  "use": "Diagrams, terminals, one-ink prints on dark.",
+  "theme": "forest",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.5%"
+  }
+ },
+ "matterhorn-poster": {
+  "file": "matterhorn-poster.svg",
+  "width": 1211,
+  "height": 908,
+  "use": "Big flat posters, stickers, laser cuts.",
+  "theme": "espresso",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.3%"
+  }
+ },
+ "matterhorn-torn": {
+  "file": "matterhorn-torn.svg",
+  "width": 1211,
+  "height": 908,
+  "use": "Playful covers and social posts.",
+  "theme": "midnight",
+  "climber": {
+   "left": "42.0%",
+   "bottom": "98.3%"
+  }
+ },
+ "spire": {
+  "file": "spire.png",
+  "width": 1200,
+  "height": 1040,
+  "use": "One hard goal. Tall, narrow spaces.",
+  "theme": "midnight",
+  "climber": {
+   "left": "52.1%",
+   "bottom": "93.8%"
+  }
+ },
+ "twin": {
+  "file": "twin.png",
+  "width": 1500,
+  "height": 1010,
+  "use": "Two sides, two options, a comparison.",
+  "theme": "espresso",
+  "climber": {
+   "left": "33.4%",
+   "bottom": "90.2%"
+  }
+ },
+ "snow": {
+  "file": "snow.png",
+  "width": 1500,
+  "height": 860,
+  "use": "Calm and wide. Blue accent projects.",
+  "theme": "midnight",
+  "climber": {
+   "left": "62.3%",
+   "bottom": "97.7%"
+  }
+ },
+ "range": {
+  "file": "range.png",
+  "width": 2600,
+  "height": 680,
+  "use": "Page footers and very wide banners.",
+  "theme": "forest",
+  "climber": {
+   "left": "47.4%",
+   "bottom": "94.1%"
+  }
+ },
+ "volcano": {
+  "file": "volcano.png",
+  "width": 1500,
+  "height": 660,
+  "use": "Launches and announcements.",
+  "theme": "espresso",
+  "climber": {
+   "left": "48.0%",
+   "bottom": "90.9%"
+  }
+ },
+ "cliff": {
+  "file": "cliff.png",
+  "width": 1200,
+  "height": 1230,
+  "use": "Text on the left, wall on the right edge.",
+  "theme": "paper",
+  "climber": {
+   "left": "56.3%",
+   "bottom": "88.6%"
+  }
+ },
+ "layers": {
+  "file": "layers.svg",
+  "width": 1600,
+  "height": 900,
+  "use": "Many parts or a team. Pure collage.",
+  "theme": "midnight",
+  "climber": {
+   "left": "48.8%",
+   "bottom": "96.3%"
+  }
+ }
+}
