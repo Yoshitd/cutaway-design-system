@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="232" viewBox="0 0 200 232">
+  <title>Striped guitar pick</title>
+  <defs>
+    <pattern id="pick-screen" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <circle cx="4" cy="4" r="2.3" fill="#15100e"/>
+    </pattern>
+    <clipPath id="pick-body"><path d="M101 15C159 15 190 44 183 91C175 139 121 213 99 214C74 211 22 133 16 87C10 38 46 15 101 15Z"/></clipPath>
+  </defs>
+  <path fill="#fffaf0" d="M71 5L99 3L124 5L147 10L168 21L180 33L188 41L194 57L196 79L193 100L188 118L172 151L149 185L136 201L120 217L108 226L99 229L86 223L67 206L60 197L48 183L23 142L10 112L5 89L4 66L9 48L19 33L34 20L52 10Z"/>
+  <path d="M99 10C165 8 197 42 189 90C183 139 124 220 100 222C68 218 15 133 11 89C4 44 32 10 99 10Z" fill="#15100e"/>
+  <g clip-path="url(#pick-body)">
+    <path fill="#0b7575" d="M0 0H200V230H0Z"/>
+    <path d="M161 22Q193 136 55 193L91 224L198 214L192 17Z" fill="url(#pick-screen)"/>
+    <path d="M26 73Q29 36 83 25L65 32L39 49Z" fill="#fffaf0"/>
+    <path d="M22 104L186 22L190 35L27 117Z M25 125L192 42L196 66L32 150Z" fill="#15100e"/>
+    <path d="M19 97L181 16L187 27L23 109Z M22 118L189 35L194 60L29 143Z" fill="#fffaf0"/>
+  </g>
+</svg>

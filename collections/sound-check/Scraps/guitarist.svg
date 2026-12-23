@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="240" viewBox="0 0 220 240">
+  <title>Guitarist kicking back</title>
+  <g stroke="#fffaf0" stroke-linejoin="bevel" stroke-width="7" fill="#15100e">
+    <path d="M75 56L66 48L47 50L59 41L36 42L57 29L39 26L64 22L57 10L78 15L88 8L107 16L112 27L107 27L108 38L112 43L105 46L102 53L92 53L95 61L116 74L132 92L155 76L166 90L136 117L121 115L112 107L119 128L151 164L168 209L185 218L190 231L151 233L144 222L143 216L122 180L96 161L64 194L52 197L23 171L17 177L9 172L7 143L16 138L29 145L52 156L72 126L62 99L48 109L39 92L54 68Z"/>
+  </g>
+  <path d="M69 69L92 109" stroke="#fffaf0" stroke-width="7" fill="none"/>
+  <g transform="translate(89 125) rotate(-30)">
+    <path d="M21 -8L104 -8L112 -12L138 -9L135 2L114 8L104 7L21 7Z" stroke="#fffaf0" stroke-width="6" stroke-linejoin="round" fill="#15100e"/>
+    <path d="M18 -3L110 -3L111 3L18 3Z M111 -5L133 -6L131 -1L116 4L111 3Z" fill="#ff5fa2"/>
+    <path d="M-23 -29Q-38 -34 -44 -21L-48 -2L-46 17Q-42 33 -23 32L-5 24Q4 19 13 27L34 27L40 19Q20 21 21 9L24 0Q15 -11 31 -15L45 -21L44 -27L25 -29L6 -23Q-6 -19 -23 -29Z" fill="#ff5fa2" stroke="#fffaf0" stroke-width="5.6" stroke-linejoin="bevel"/>
+    <path d="M-27 -12H-21V12H-27Z M-14 -10H-7V10H-14Z M8 -9H15V9H8Z M-25 -1H25V2H-25Z" fill="#15100e"/>
+    <circle cx="-24" cy="21" r="3" fill="#15100e"/>
+    <circle cx="-11" cy="18" r="2.8" fill="#15100e"/>
+    <path d="M38 -5V5M53 -5V5M70 -5V5M95 -5V5" fill="none" stroke="#fffaf0" stroke-width="1.7"/>
+  </g>
+  <path fill="#15100e" d="M43 89L56 80L72 104L92 109L98 116L90 123L59 115L43 106Z"/>
+  <path d="M142 87L141 77L149 72L154 75L161 70L168 74L166 86L154 94Z" fill="#15100e" stroke="#fffaf0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50 83L60 99L68 103M45 109L58 118L83 123" fill="none" stroke="#fffaf0" stroke-width="3.5"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="3" d="M148 221L166 219M17 145L18 164M90 37L97 33L103 34"/>
+  <path fill="none" stroke="#fffaf0" opacity="0.42" stroke-width="1.2" d="M142.4 177.5l2 -0.2M141.2 186.6l1.1 0.3M135.5 185.5l2 -0.5M136.5 174.3l1.8 0.9M142.6 187.3l1.5 -0.5M136.2 177.5l0.8 0.7M145.1 184.8l1.4 -0.2M136.2 187l0.9 0.6M145.4 182.8l1.3 0.1M137.6 186.4l0.5 0.8M136.5 175l2 -0.3M142.6 185.1l2.1 0.7M135 182.8l1.2 0.3M134.5 183.1l1.4 -0.2M65.7 167.8l1.4 -0.9M56.2 167.8l1 -0.7M62 165.8l0.7 0.5M62.7 173.5l1.4 0.4M63 172.8l0.6 0.5M61 165.6l1.3 0.2M53.4 167.3l0.7 -0.1M58.9 177.5l0.6 0.3M64.5 166.8l1.7 -0.2M65.4 169.1l1.3 -0.2M53.8 167.7l1.8 0.2M62.3 177.6l1.5 0.3M56.1 166.5l1.8 0.5M62.8 166.6l2.2 -0.9M82.6 30.5l1.4 -0.6M86 32.2l1.6 -0.9M81.1 35.7l1.5 -1M70.4 35.4l1.8 -0.7M77.7 35.3l2 -0.4M74.8 39l1.4 -0.1M76.2 37l1.2 0.6M79.1 38.5l1.2 -0.3M83.4 27.8l1 -0.2M79.8 26.2l1.9 -0.9M69.5 32.5l2 0.7M74.7 36.9l1.5 0.5M82.7 38.4l1.2 0.6M72.5 33.7l1.7 0.5"/>
+</svg>

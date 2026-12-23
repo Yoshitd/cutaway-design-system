@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="680" viewBox="0 0 240 680">
+  <title>Turntable tonearm</title>
+  <defs>
+    <pattern id="tonearm-screen" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="3" cy="3" r="1.45" fill="#15100e"/>
+    </pattern>
+  </defs>
+  <g transform="rotate(4 169 100)">
+    <path d="M127 9L162 10L177 6L211 9L211 45L220 56L231 73L236 96L232 122L223 140L202 159L179 166L146 164L122 153L107 130L102 111L103 84L111 65L127 47Z" fill="#fffaf0"/>
+    <rect x="134" y="15" width="70" height="54" fill="#15100e"/>
+    <path d="M144 20H184V52H144Z" fill="#eadfc8"/>
+    <path d="M153 20H165V52H153Z" fill="#fffaf0"/>
+    <path d="M140 24H198M140 31H198M140 38H198" stroke="#15100e" stroke-width="2.4"/>
+    <circle cx="169" cy="100" r="60" fill="#15100e"/>
+    <circle cx="169" cy="100" r="51.8" fill="#eadfc8" stroke="#fffaf0" stroke-width="3"/>
+    <path fill="url(#tonearm-screen)" d="M218 84A52 52 0 0 1 124 126L220 87Z"/>
+    <circle cx="169" cy="100" r="42.5" fill="#15100e"/>
+    <path d="M126 93A44 44 0 0 1 202 70" fill="none" stroke="#fffaf0" stroke-width="2.6"/>
+    <g fill="#15100e"><circle cx="121" cy="101" r="3.6"/><circle cx="217" cy="101" r="3.6"/></g>
+  </g>
+  <g stroke-linejoin="round" fill="none">
+    <path d="M169 100L144 407C141 452 127 478 99 530" stroke="#fffaf0" stroke-width="40"/>
+    <path d="M169 100L144 407C141 452 127 478 99 530" stroke="#15100e" stroke-width="29"/>
+    <path d="M167 102L142 407C139 452 125 478 97 530" stroke="#eadfc8" stroke-width="14"/>
+    <path d="M164 104L139 406C136 451 122 477 94 529" stroke="#fffaf0" stroke-width="6"/>
+    <path d="M171 104L146 408C143 453 129 479 101 531" stroke="#15100e" stroke-width="2"/>
+  </g>
+  <g transform="rotate(4.65 169 100)">
+    <path d="M148 70H190V163H148Z" fill="#15100e" stroke="#fffaf0" stroke-width="4"/>
+    <circle cx="169" cy="95" r="28" fill="#15100e" stroke="#fffaf0" stroke-width="3"/>
+    <circle cx="169" cy="95" r="20" fill="#eadfc8"/>
+    <circle cx="169" cy="95" r="15" fill="url(#tonearm-screen)"/>
+    <path d="M159 103L179 87" stroke="#15100e" stroke-width="4.5"/>
+    <path d="M155 128H183M155 137H183M155 146H183" stroke="#fffaf0" stroke-width="3"/>
+    <path d="M154 184H184V210H154Z" fill="#15100e"/>
+    <path d="M156 188H181M156 197H181" stroke="#fffaf0" stroke-width="3"/>
+  </g>
+  <g transform="translate(101 525) rotate(27)">
+    <path d="M-23 -29L21 -29L22 11L33 18L31 28L69 56L60 71L31 53L32 121L2 144L-32 119L-34 16L-22 8Z" fill="#fffaf0"/>
+    <path d="M7 25L62 58L58 64L5 38Z" fill="#15100e"/>
+    <path d="M-17 -24H16V15H-17Z" fill="#15100e"/>
+    <path d="M-11 -20H2V-1H-11Z" fill="#eadfc8"/>
+    <path d="M-11 -16H11M-11 -9H11" stroke="#15100e" stroke-width="2.5"/>
+    <path d="M-27 21L-15 6H14L26 21L25 116L1 137L-26 116Z" fill="#15100e"/>
+    <path d="M-21 25L-12 13H10L17 23L16 110L-3 124L-20 111Z" fill="#ff5fa2"/>
+    <path d="M-20 83L16 56V110L-3 124L-20 111Z" fill="url(#tonearm-screen)"/>
+    <path d="M-12 35H6M-12 46H6M-12 57H6" stroke="#15100e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-11 93L-12 111L-1 116L8 108V91Z" fill="#15100e"/>
+    <circle cx="-2" cy="102" r="4.5" fill="#fffaf0"/>
+  </g>
+</svg>

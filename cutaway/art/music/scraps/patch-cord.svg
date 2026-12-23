@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240">
+  <title>Patch cord with two quarter-inch plugs</title>
+  <g fill="none" stroke="#fffaf0" stroke-width="27">
+    <path d="M125 179C228 214 406 136 406 78C406 6 224 3 224 78C224 142 395 209 511 181"/>
+    <path stroke="#15100e" stroke-width="17" d="M125 179C228 214 406 136 406 78C406 6 224 3 224 78C224 142 395 209 511 181"/>
+    <path d="M224 78C224 142 395 209 511 181"/>
+    <path stroke="#15100e" stroke-width="17" d="M224 77.5C224 142 395 209 511 181"/>
+  </g>
+  <g transform="translate(143 185) rotate(17)">
+    <path fill="#15100e" stroke="#fffaf0" stroke-width="8" stroke-linejoin="bevel" d="M0 -12L-16 -12L-23 -22L-77 -22L-82 -12L-84 -9L-121 -9L-130 -10L-139 -6L-139 6L-130 10L-121 9L-84 9L-82 12L-77 22L-23 22L-16 12L0 12Z"/>
+    <path fill="#eadfc8" d="M-136 -3L-130 -6L-123 -4L-123 4L-130 6L-136 3Z M-118 -5H-84V4H-118Z"/>
+    <path fill="none" stroke="#fffaf0" stroke-width="4" d="M-76 -13V13M-65 -13L-65 13M-31 -14V14M-23 -12V12M-12 -8V8"/>
+    <path fill="none" stroke="#eadfc8" stroke-width="2.7" d="M-60 -9L-53 9M-53 -9L-46 9M-46 -9L-39 9M-55 9L-47 -9M-48 9L-40 -9"/>
+  </g>
+  <g transform="translate(496 184) rotate(166)">
+    <path fill="#15100e" stroke="#fffaf0" stroke-width="8" stroke-linejoin="bevel" d="M0 -12L-16 -12L-23 -22L-77 -22L-82 -12L-84 -9L-121 -9L-130 -10L-139 -6L-139 6L-130 10L-121 9L-84 9L-82 12L-77 22L-23 22L-16 12L0 12Z"/>
+    <path fill="#eadfc8" d="M-136 -3L-130 -6L-123 -4L-123 4L-130 6L-136 3Z M-118 -5H-84V4H-118Z"/>
+    <path fill="#ff5fa2" d="M-76 -16L-25 -16L-21 -10L-21 10L-25 16L-76 16Z"/>
+    <path fill="none" stroke="#15100e" stroke-width="4" d="M-66 -16V16M-32 -16V16"/>
+    <path fill="none" stroke="#fffaf0" stroke-width="3.5" d="M-57 9L-40 9M-12 -8V8"/>
+  </g>
+  <path fill="none" stroke="#eadfc8" opacity="0.36" stroke-width="1.5" d="M161.8 186.9l1 0.9M176.7 189.8l0.8 -0.9M164.5 186.9l1.8 0.4M173.8 188l0.5 0.2M159.1 187.2l0.7 0.2M170.4 189.8l1.2 -0.9M173.3 186.3l0.8 0.1M166.1 187.2l1 -0.8M162.4 188.1l1.9 0.1M163.3 187.1l0.7 -0.8M160.3 187.2l1.1 0.1M453.8 188.1l1.9 -0.5M462.5 189.9l1 0.9M445.9 188.2l1.8 -0.5M455.6 190.2l2.1 -0.6M449.6 190l1.4 0.9M446.3 190.7l0.9 -0.8M455.3 190.5l0.5 0.7M461.7 188.9l1 0.4M453.9 188.1l1.6 -0.5M445.5 190.3l1.9 -0.1M462.3 190l1.1 -0.2"/>
+</svg>

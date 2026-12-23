@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="240" viewBox="0 0 220 240">
+  <title>Crossed wooden drumsticks</title>
+  <g transform="translate(110 122) rotate(37)">
+    <path d="M-12 129L-10 -59L-5 -107L-8 -115L-7 -127L-2 -133L6 -132L9 -125L9 -116L6 -108L11 -52L12 129Q0 137 -12 129Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M-10 128L-8 -59L-4 -109L-7 -116L-6 -126L-2 -131L5 -130L7 -125L7 -116L4 -109L9 -52L10 128Q0 134 -10 128Z" fill="#f1e6d4" stroke="#15100e" stroke-width="4" stroke-linejoin="bevel"/>
+    <path d="M-9 58L10 58L10 82L-9 82Z" fill="#ff5fa2" stroke="#15100e" stroke-width="3"/>
+    <path d="M-4 -28L-3 -51L0 -66M4 20L4 52M3 94L4 120M-4 107L-4 121" fill="none" stroke="#857560" stroke-width="1.7"/>
+  </g>
+  <g transform="translate(110 122) rotate(-37)">
+    <path d="M-12 129L-10 -59L-5 -107L-8 -115L-7 -127L-2 -133L6 -132L9 -125L9 -116L6 -108L11 -52L12 129Q0 137 -12 129Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M-10 128L-8 -59L-4 -109L-7 -116L-6 -126L-2 -131L5 -130L7 -125L7 -116L4 -109L9 -52L10 128Q0 134 -10 128Z" fill="#f1e6d4" stroke="#15100e" stroke-width="4" stroke-linejoin="bevel"/>
+    <path d="M-9 58L10 58L10 82L-9 82Z" fill="#ff5fa2" stroke="#15100e" stroke-width="3"/>
+    <path d="M-4 -37L-2 -53L-1 -85M3 -115L3 -123M3 -18L5 20M-4 4L-4 48M3 88L4 119" fill="none" stroke="#857560" stroke-width="1.7"/>
+  </g>
+</svg>

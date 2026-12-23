@@ -1,0 +1,168 @@
+{
+  "scenes": [
+    {
+      "id": "summit-stereo",
+      "title": "Summit Stereo",
+      "theme": "midnight",
+      "alt": "A climber reaches the summit of a mountain framed by a pair of studio headphones.",
+      "file": "scenes/summit-stereo.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/headphones.webp",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "needle-drop",
+      "title": "Needle Drop",
+      "theme": "espresso",
+      "alt": "A turntable needle rests on a vinyl record above a cobalt sleeve printed with a mountain.",
+      "file": "scenes/needle-drop.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/record.webp",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "low-end",
+      "title": "Low End",
+      "theme": "midnight",
+      "alt": "An electric bass leans across a torn blue slope. A striped guitar pick sits beside the strings.",
+      "file": "scenes/low-end.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/bass.webp",
+        "width": 683,
+        "height": 1024
+      }
+    },
+    {
+      "id": "feedback",
+      "title": "Feedback",
+      "theme": "forest",
+      "alt": "A tiny guitarist balances on top of a giant combo amplifier with a cable looped at its feet.",
+      "file": "scenes/feedback.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/amp.webp",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "open-mic",
+      "title": "Open Mic",
+      "theme": "midnight",
+      "alt": "A chrome microphone rises above a tiny singer performing on a torn strip of blue paper.",
+      "file": "scenes/open-mic.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/microphone.webp",
+        "width": 683,
+        "height": 1024
+      }
+    },
+    {
+      "id": "brass",
+      "title": "Brass Line",
+      "theme": "paper",
+      "alt": "A trumpet points up across a torn blue beam. A climber stands on a valve and two notes rise above the bell.",
+      "file": "scenes/brass.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/trumpet.webp",
+        "width": 1024,
+        "height": 683
+      }
+    },
+    {
+      "id": "backbeat",
+      "title": "Backbeat",
+      "theme": "espresso",
+      "alt": "A miniature drummer plays on the skin of a huge pink snare with crossed sticks.",
+      "file": "scenes/backbeat.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/snare.webp",
+        "width": 1024,
+        "height": 683
+      }
+    },
+    {
+      "id": "loop-point",
+      "title": "Loop Point",
+      "theme": "midnight",
+      "alt": "A pad sampler with a pink waveform on its display, a loop of cable and a climber on the top dial.",
+      "file": "scenes/loop-point.webp",
+      "width": 1200,
+      "height": 1200,
+      "cutout": {
+        "file": "cutouts/sampler.webp",
+        "width": 1024,
+        "height": 1024
+      }
+    }
+  ],
+  "scraps": [
+    {
+      "file": "scraps/drummer.svg",
+      "width": 260,
+      "height": 220
+    },
+    {
+      "file": "scraps/drumsticks.svg",
+      "width": 220,
+      "height": 240
+    },
+    {
+      "file": "scraps/eighth-notes.svg",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "scraps/guitarist.svg",
+      "width": 220,
+      "height": 240
+    },
+    {
+      "file": "scraps/patch-cord.svg",
+      "width": 640,
+      "height": 240
+    },
+    {
+      "file": "scraps/pick.svg",
+      "width": 200,
+      "height": 232
+    },
+    {
+      "file": "scraps/record-sleeve.svg",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "file": "scraps/singer.svg",
+      "width": 220,
+      "height": 240
+    },
+    {
+      "file": "scraps/tonearm.svg",
+      "width": 240,
+      "height": 680
+    },
+    {
+      "file": "scraps/waveform.svg",
+      "width": 1120,
+      "height": 168
+    }
+  ]
+}
